@@ -4,6 +4,8 @@
 
 Alexandria, Egypt · [LinkedIn](https://www.linkedin.com/in/omnia-mahmoud-910a11255) · omniamahmoud1180@gmail.com
 
+[![Portfolio](https://img.shields.io/badge/portfolio-0mniaa.github.io%2Fportfolio-E4693B?style=for-the-badge&labelColor=0A0A0B)](https://0mniaa.github.io/portfolio/)
+
 ---
 
 ## What I work on
@@ -17,12 +19,14 @@ Retrieval-augmented generation, reranking, agentic workflows, and the evaluation
 
 ## Selected work
 
+The live case studies, with the numbers behind each one, are at **[0mniaa.github.io/portfolio](https://0mniaa.github.io/portfolio/)**.
+
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**Bayyina**](https://github.com/0mniaa/bayyina) | Arabic-first document QA. Dense and BM25 retrieve in parallel, RRF fuses the rankings, a cross-encoder reranks, and a gate refuses when the evidence doesn't support an answer. nDCG@10 0.859 → 0.959 with the reranker. | Python · FastAPI · pgvector · BM25 · RRF · cross-encoder · LangGraph |
-| **SANAD** *(in progress)* | Talk to your own databases in Arabic or English. It reads the schema, writes the SQL, runs it, and answers with the number and the query that produced it. | LangChain · LangGraph · text-to-SQL · MCP · local LLM |
-| **Careely** *(private)* | The AI layer of a career platform: job recommendation, ATS resume-to-job matching with BGE + Qwen reasoning, and a document-aware career assistant. | BGE · Qwen · pgvector · cross-encoder · LangGraph · llama.cpp |
-| **Medical Assistant** | Clinical QA over 191,808 DrugBank interaction pairs across 1,706 drugs. Three FAISS indexes, a fine-tuned Qwen, a seven-step agent for gaps, and guardrails that refuse dosage advice. | PyTorch · Transformers · FAISS · Qwen · Gradio |
+| [**SANAD**](https://0mniaa.github.io/portfolio/) *(in progress)* | Talk to your own databases in Arabic or English. It reads the schema, writes the SQL, runs it, and answers with the number and the query that produced it. | LangChain · LangGraph · text-to-SQL · MCP · local LLM |
+| [**Careely**](https://0mniaa.github.io/portfolio/) *(private)* | The AI layer of a career platform: job recommendation, ATS resume-to-job matching with BGE + Qwen reasoning, and a document-aware career assistant. | BGE · Qwen · pgvector · cross-encoder · LangGraph · llama.cpp |
+| [**Medical Assistant**](https://0mniaa.github.io/portfolio/) | Clinical QA over 191,808 DrugBank interaction pairs across 1,706 drugs. Three FAISS indexes, a fine-tuned Qwen, a seven-step agent for gaps, and guardrails that refuse dosage advice. | PyTorch · Transformers · FAISS · Qwen · Gradio |
 
 ## Toolbox
 
