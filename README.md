@@ -2,10 +2,16 @@
 
 **AI engineer.** I build the retrieval and evaluation layer of LLM systems: the part that decides whether the model actually knows enough to answer.
 
-Alexandria, Egypt · [LinkedIn](https://www.linkedin.com/in/omnia-mahmoud-910a11255) · omniamahmoud1180@gmail.com
-[![Portfolio](https://img.shields.io/badge/portfolio-0mniaa.github.io%2Fportfolio-E4693B?style=for-the-badge&labelColor=0A0A0B)](https://0mniaa.github.io/portfolio/)
+<p align="center">
+<a href="https://0mniaa.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0mniaa.github.io%2Fportfolio-E4693B?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/omnia-mahmoud-910a11255"><img src="https://img.shields.io/badge/LinkedIn-Omnia%20Mahmoud-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:omniamahmoud1180@gmail.com"><img src="https://img.shields.io/badge/Email-omniamahmoud1180%40gmail.com-E4693B?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<img src="https://img.shields.io/badge/Alexandria-Egypt-4A473F?style=flat-square&logo=googlemaps&logoColor=white" alt="Alexandria, Egypt">
+</p>
 
-[![Omnia Mahmoud — portfolio](portfolio.png)](https://0mniaa.github.io/portfolio/)
+<p align="center">
+<a href="https://0mniaa.github.io/portfolio/"><img src="portfolio.png" width="760" alt="Omnia Mahmoud — portfolio"></a>
+</p>
 
 ---
 
@@ -29,16 +35,18 @@ The live case studies, with the numbers behind each one, are at **[0mniaa.github
 | [**Careely**](https://0mniaa.github.io/portfolio/) *(private)* | The AI layer of a career platform: job recommendation, ATS resume-to-job matching with BGE + Qwen reasoning, and a document-aware career assistant. | BGE · Qwen · pgvector · cross-encoder · LangGraph · llama.cpp |
 | [**Medical Assistant**](https://0mniaa.github.io/portfolio/) | Clinical QA over 191,808 DrugBank interaction pairs across 1,706 drugs. Three FAISS indexes, a fine-tuned Qwen, a seven-step agent for gaps, and guardrails that refuse dosage advice. | PyTorch · Transformers · FAISS · Qwen · Gradio |
 
-## Toolbox
+## Stack
 
-```
-Language      Python · SQL · C++
-Models        PyTorch · Hugging Face Transformers · Qwen · fine-tuning · llama.cpp (GGUF)
-Retrieval     Sentence Transformers · FAISS · pgvector · BM25 · RRF · cross-encoders
-Orchestration LangChain · LangGraph · MCP
-Backend       FastAPI · Docker · Kubernetes · REST
-Evaluation    nDCG@10 · Recall@k · retrieval and generation benchmarks
-```
+| | |
+| --- | --- |
+| **AI & ML** | Machine learning · deep learning · NLP · computer vision · recommender systems |
+| **Generative AI** | LLMs · prompt engineering · agentic workflows · RAG · fine-tuning · structured outputs |
+| **Retrieval** | Embeddings · FAISS · pgvector · BM25 · hybrid search · cross-encoder reranking |
+| **Models** | PyTorch · Hugging Face Transformers · Qwen · BGE · llama.cpp (GGUF) · vLLM |
+| **Orchestration** | LangChain · LangGraph · MCP · tool calling · multi-step workflows |
+| **Data** | Python · SQL · C++ · pandas · data pipelines · unstructured data ingestion |
+| **Backend** | FastAPI · PostgreSQL · Redis · Docker · Kubernetes · REST APIs · CUDA |
+| **Evaluation** | nDCG@10 · Recall@k · MRR · precision@k · RAG and generation benchmarks |
 
 ## Currently
 
