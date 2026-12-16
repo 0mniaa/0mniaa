@@ -1,24 +1,49 @@
-# 💫 About Me:
-Hi! I'm Omnia Mahmoud — a tech enthusiast with a strong passion for Artificial Intelligence.  <br>I enjoy working with Python and exploring the fields of Machine Learning, Deep Learning, and Natural Language Processing.<br><br>I also have experience with database technologies like MySQL, SQL Server, and PostgreSQL.  <br>In addition to Python, I’m familiar with C++ and enjoy problem-solving using different programming languages.<br><br>I'm always looking to grow my skills and learn new things in AI, data science, and software development.  <br>Right now, I'm focused on improving my understanding of models, algorithms, and real-world applications of ML and NLP.<br><br>Currently learning: advanced ML techniques, transformers, and deep learning frameworks.  <br>Ask me about: Python, ML, DL, NLP, databases, and getting started with AI projects.  <br>Connect with me on LinkedIn: https://www.linkedin.com/in/omnia-mahmoud-910a11255/ <br>Fun fact: I love turning complex data problems into simple, useful solutions.<br><br>Thanks for visiting my profile!<br>
+# Omnia Mahmoud
 
+**AI engineer.** I build the retrieval and evaluation layer of LLM systems: the part that decides whether the model actually knows enough to answer.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/omnia-mahmoud-910a11255/) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=0mniaa&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=0mniaa&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=0mniaa&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=0mniaa&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=0mniaa&limit=5&theme=default_repocard&combine_all_yearly_contributions=true)
+Alexandria, Egypt · [LinkedIn](https://www.linkedin.com/in/omnia-mahmoud-910a11255) · omniamahmoud1180@gmail.com
 
 ---
-[![](https://visitcount.itsvg.in/api?id=0mniaa&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## What I work on
+
+Retrieval-augmented generation, reranking, agentic workflows, and the evaluation that tells you which of them is actually working. Most of my work is in Python, on open models, deployed in containers rather than behind someone else's API.
+
+- **Retrieval that can be measured** — dense, sparse, fusion, cross-encoder reranking, and the metrics that separate them (nDCG@10, Recall@k).
+- **Agents with boundaries** — multi-step LangGraph workflows with explicit permissions, retries and abstention instead of open-ended loops.
+- **Bilingual by default** — Arabic and English as first-class inputs, not a translation layer bolted on afterwards.
+- **Local inference** — quantised GGUF models through llama.cpp when the system has to run on its own hardware.
+
+## Selected work
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Bayyina**](https://github.com/0mniaa/bayyina) | Arabic-first document QA. Dense and BM25 retrieve in parallel, RRF fuses the rankings, a cross-encoder reranks, and a gate refuses when the evidence doesn't support an answer. nDCG@10 0.859 → 0.959 with the reranker. | Python · FastAPI · pgvector · BM25 · RRF · cross-encoder · LangGraph |
+| **SANAD** *(in progress)* | Talk to your own databases in Arabic or English. It reads the schema, writes the SQL, runs it, and answers with the number and the query that produced it. | LangChain · LangGraph · text-to-SQL · MCP · local LLM |
+| **Careely** *(private)* | The AI layer of a career platform: job recommendation, ATS resume-to-job matching with BGE + Qwen reasoning, and a document-aware career assistant. | BGE · Qwen · pgvector · cross-encoder · LangGraph · llama.cpp |
+| **Medical Assistant** | Clinical QA over 191,808 DrugBank interaction pairs across 1,706 drugs. Three FAISS indexes, a fine-tuned Qwen, a seven-step agent for gaps, and guardrails that refuse dosage advice. | PyTorch · Transformers · FAISS · Qwen · Gradio |
+
+## Toolbox
+
+```
+Language      Python · SQL · C++
+Models        PyTorch · Hugging Face Transformers · Qwen · fine-tuning · llama.cpp (GGUF)
+Retrieval     Sentence Transformers · FAISS · pgvector · BM25 · RRF · cross-encoders
+Orchestration LangChain · LangGraph · MCP
+Backend       FastAPI · Docker · Kubernetes · REST
+Evaluation    nDCG@10 · Recall@k · retrieval and generation benchmarks
+```
+
+## Currently
+
+- Building SANAD: a bilingual text-to-SQL agent that compiles, validates and runs its own queries.
+- Running the next Bayyina evaluation on a public multilingual benchmark instead of a ten-question set.
+
+## Background
+
+AI engineer at Digiations (2025–2026), building production RAG pipelines and multi-step LLM workflows. Generative AI track of the MCIT Digital Egypt Pioneers Initiative, where I built the Medical Assistant capstone. BSc in Computer Science and Artificial Intelligence, Sadat City University.
+
+---
+
+Open to AI engineering work. The fastest way to reach me is email.
