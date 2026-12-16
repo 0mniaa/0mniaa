@@ -3,6 +3,7 @@
 **AI engineer.** I build the retrieval and evaluation layer of LLM systems: the part that decides whether the model actually knows enough to answer.
 
 Alexandria, Egypt · [LinkedIn](https://www.linkedin.com/in/omnia-mahmoud-910a11255) · omniamahmoud1180@gmail.com
+[![Portfolio](https://img.shields.io/badge/portfolio-0mniaa.github.io%2Fportfolio-E4693B?style=for-the-badge&labelColor=0A0A0B)](https://0mniaa.github.io/portfolio/)
 
 [![Omnia Mahmoud — portfolio](portfolio.png)](https://0mniaa.github.io/portfolio/)
 
