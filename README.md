@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-<a href="https://0mniaa.github.io/portfolio/"><img src="portfolio.png" width="760" alt="Omnia Mahmoud — portfolio"></a>
+<a href="https://0mniaa.github.io/portfolio/"><img src="portfolio1.png" width="760" alt="Omnia Mahmoud — portfolio"></a>
 </p>
 
 ---
